@@ -12,7 +12,6 @@ scripts/download_reference_media.py
 scripts/prepare_profile_media.py
 scripts/preview_profile.py
 scripts/requirements-preview.txt
-scripts/seed_contribution_snake.py
 info-card.svg
 madhav-ascii.svg
 source.png

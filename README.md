@@ -95,14 +95,6 @@
 
 ---
 
-## CONTRIBUTION SNAKE
-
-<div align="center">
-  <img src="./assets/github-snake.svg" width="900" alt="Animated snake eating Madhav's GitHub contributions" />
-</div>
-
----
-
 ## GITHUB TROPHIES
 
 <div align="center">
