@@ -1,8 +1,6 @@
 <div align="center">
 
-<h1>Madhav Joshi · Applied AI Engineer</h1>
-
-<p>I study computer science at Marwadi University in India. I build multimodal agents, computer vision systems and tools for inspecting AI decisions.</p>
+<h1>Madhav Joshi</h1>
 
 <p><a href="https://www.madhavvv.in/">Portfolio</a> · <a href="https://www.madhavvv.in/projects">Projects</a> · <a href="https://www.madhavvv.in/research">Research</a> · <a href="https://www.madhavvv.in/blog">Technical articles</a> · <a href="https://pypi.org/user/madhavvv.in/">PyPI</a></p>
 
@@ -34,8 +32,6 @@
 ## RESEARCH & BUILDS
 
 - [MedoraAI](https://github.com/AcID3r/medora-ai) explores explainable medical imaging in a clinician-reviewed research prototype.
-- [NOVA-X](https://www.madhavvv.in/projects/nova-x) combines visual reasoning and hybrid document retrieval across six agents.
-- [AEGIS-R](https://www.madhavvv.in/projects/aegis-r) connects computer vision, spatial memory and robot planning.
 - [ClaimCheck](https://github.com/AcID3r/ClaimCheck) traces draft claims to policy excerpts and finds missing disclosures.
 - [Multi-agent pathfinding](https://github.com/AcID3r/A-Comparative-Study-of-Deep-Q-Networks-and-Traditional-Algorithms-for-Multi-Agent) compares classical planners with deep Q-networks across 15,120 evaluation episodes. Read the [Zenodo preprint](https://doi.org/10.5281/zenodo.23207956).
 
