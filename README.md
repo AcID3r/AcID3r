@@ -1,11 +1,5 @@
 <div align="center">
 
-<h1>Madhav Joshi</h1>
-
-<p><a href="https://www.madhavvv.in/">Portfolio</a> · <a href="https://www.madhavvv.in/projects">Projects</a> · <a href="https://www.madhavvv.in/research">Research</a> · <a href="https://www.madhavvv.in/blog">Technical articles</a> · <a href="https://pypi.org/user/madhavvv.in/">PyPI</a></p>
-
-<img src="./assets/acid3r-pixel.svg" width="900" alt="AcID3r in lime block lettering" />
-
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/surveillance-header-mobile.svg" />
   <img src="./assets/surveillance-header.svg" width="900" alt="Madhav Joshi — AI/ML engineer building deep learning systems, multimodal agents and autonomous robotics. Surveillance-style terminal with Madhav's portrait." />
