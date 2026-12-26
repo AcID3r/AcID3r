@@ -25,10 +25,7 @@
 - [ClaimCheck](https://github.com/AcID3r/ClaimCheck) traces draft claims to policy excerpts and finds missing disclosures.
 - [Multi-agent pathfinding](https://github.com/AcID3r/A-Comparative-Study-of-Deep-Q-Networks-and-Traditional-Algorithms-for-Multi-Agent) compares classical planners with deep Q-networks across 15,120 evaluation episodes. Read the [Zenodo preprint](https://doi.org/10.5281/zenodo.23207956).
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/research-projects-mobile.svg" />
-  <img src="./assets/research-projects.svg" width="900" alt="MedoraAI: explainable multi-organ clinical decision support using RAD-DINO, Grad-CAM and PyTorch. NOVA-X: six-agent multimodal operations with LangGraph and hybrid Qdrant RAG. AEGIS-R: vision-language robotics with ROS2, YOLOv8, SAM and spatial memory." />
-</picture>
+
 
 ---
 
