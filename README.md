@@ -79,6 +79,13 @@
 
 <hr/>
 
+<br/>
+<img src="./assets/developer-quote.svg" width="900" alt="There are only two hard things in Computer Science: cache invalidation and naming things. — Phil Karlton" />
+
+<br/>
+
+<hr/>
+
 <p align="center">
   <a href="https://githubcard.com/AcID3r/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-activity">
     <img src="https://githubcard.com/AcID3r.svg?template=profile-instrument-activity"
@@ -86,15 +93,6 @@
          width="900" />
   </a>
 </p>
-
-
-<hr/>
-
-<br/>
-
-<img src="./assets/developer-quote.svg" width="900" alt="There are only two hard things in Computer Science: cache invalidation and naming things. — Phil Karlton" />
-
-<br/>
 
 <hr/>
 
