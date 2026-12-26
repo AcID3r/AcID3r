@@ -92,11 +92,12 @@
 
 ---
 
+
 <br/>
 
 <img src="./assets/developer-quote.svg" width="900" alt="There are only two hard things in Computer Science: cache invalidation and naming things. — Phil Karlton" />
 
-<br/><br/>
+<br/>
 
 <img src="./assets/critical-error.svg" width="520" alt="Curiosity.exe — Critical Error: Research loop detected. The engineer keeps turning papers into working systems. Continue building?" />
 
