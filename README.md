@@ -13,8 +13,9 @@
 <a href="https://www.madhavvv.in/"><img src="./assets/social-portfolio.svg" width="140" height="46" alt="Madhav Joshi's portfolio" /></a>
 
 </div>
----
----
+
+
+<hr/>
 
 # TECHNICAL STACK
 
