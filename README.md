@@ -7,7 +7,6 @@
 </picture>
 
 <br/><br/>
-
 <a href="https://github.com/AcID3r"><img src="./assets/social-github.svg" width="140" height="46" alt="GitHub" /></a>
 <a href="mailto:madhav.joshi7373@gmail.com"><img src="./assets/social-gmail.svg" width="140" height="46" alt="Email Madhav" /></a>
 <a href="https://www.linkedin.com/in/madhav-ai/"><img src="./assets/social-linkedin.svg" width="140" height="46" alt="LinkedIn" /></a>
@@ -15,7 +14,6 @@
 
 </div>
 
----
 ---
 
 # TECHNICAL STACK
@@ -75,6 +73,7 @@
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
 
 </div>
+---
 
 <p align="center">
   <a href="https://githubcard.com/AcID3r/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-activity">
