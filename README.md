@@ -13,7 +13,7 @@
 <a href="https://www.madhavvv.in/"><img src="./assets/social-portfolio.svg" width="140" height="46" alt="Madhav Joshi's portfolio" /></a>
 
 </div>
-
+---
 ---
 
 # TECHNICAL STACK
@@ -73,7 +73,6 @@
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
 
 </div>
----
 
 <p align="center">
   <a href="https://githubcard.com/AcID3r/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-activity">
