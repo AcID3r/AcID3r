@@ -88,7 +88,6 @@
 
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
 
-<img src="./contrib-heatmap.svg" width="860" alt="Madhav's GitHub contribution graph — auto-refreshed daily" />
 </div>
 
 ---
