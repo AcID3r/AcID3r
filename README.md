@@ -4,7 +4,11 @@
 <br/>
 
 <p align="center">
-  <a href="https://githubcard.com/AcID3r/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-activity"><img src="https://githubcard.com/AcID3r.svg?template=profile-instrument-activity" alt="GitHub profile card" width="600" /></a>
+  <a href="https://githubcard.com/AcID3r/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-activity">
+    <img src="https://githubcard.com/AcID3r.svg?template=profile-instrument-activity"
+         alt="GitHub profile card"
+         width="900" />
+  </a>
 </p>
 
 <picture>
