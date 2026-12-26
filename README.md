@@ -92,14 +92,6 @@
 
 ---
 
-## GITHUB TROPHIES
-
-<div align="center">
-  <a href="https://github-profile-trophy.vercel.app/?username=AcID3r"><img src="./assets/github-trophies.svg" width="900" alt="GitHub profile trophies for AcID3r — cached from the live community service" /></a>
-</div>
-
-<div align="center">
-
 <br/>
 
 <img src="./assets/developer-quote.svg" width="900" alt="There are only two hard things in Computer Science: cache invalidation and naming things. — Phil Karlton" />
