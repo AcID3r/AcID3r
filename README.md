@@ -17,6 +17,8 @@
 
 <hr/>
 
+<hr/>
+
 # TECHNICAL STACK
 
 <div align="center">
@@ -83,8 +85,8 @@
   </a>
 </p>
 
----
 
+<hr/>
 
 <br/>
 
