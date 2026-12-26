@@ -3,6 +3,12 @@
 
 <br/>
 
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/aura-showcase-mobile.svg" />
+  <img src="./assets/aura-showcase.svg" width="900" alt="Building intelligent systems. From pixels to perception. Always learning. Craft matters." />
+</picture>
+
 <p align="center">
   <a href="https://githubcard.com/AcID3r/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-activity">
     <img src="https://githubcard.com/AcID3r.svg?template=profile-instrument-activity"
@@ -10,11 +16,6 @@
          width="900" />
   </a>
 </p>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/aura-showcase-mobile.svg" />
-  <img src="./assets/aura-showcase.svg" width="900" alt="Building intelligent systems. From pixels to perception. Always learning. Craft matters." />
-</picture>
 
 <br/><br/>
 
