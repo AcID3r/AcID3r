@@ -99,6 +99,8 @@
 
 <br/>
 
-<img src="./assets/critical-error.svg" width="520" alt="Curiosity.exe — Critical Error: Research loop detected. The engineer keeps turning papers into working systems. Continue building?" />
+<p align="center">
+  <img src="./assets/critical-error.svg" width="520" alt="Curiosity.exe – Critical Error" />
+</p>
 
 </div>
