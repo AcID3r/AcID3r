@@ -1,21 +1,10 @@
 <div align="center">
-
-
 <br/>
-
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/aura-showcase-mobile.svg" />
   <img src="./assets/aura-showcase.svg" width="900" alt="Building intelligent systems. From pixels to perception. Always learning. Craft matters." />
 </picture>
-
-<p align="center">
-  <a href="https://githubcard.com/AcID3r/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-activity">
-    <img src="https://githubcard.com/AcID3r.svg?template=profile-instrument-activity"
-         alt="GitHub profile card"
-         width="900" />
-  </a>
-</p>
 
 <br/><br/>
 
@@ -27,15 +16,6 @@
 </div>
 
 ---
-
-## RESEARCH & BUILDS
-
-- [MedoraAI](https://github.com/AcID3r/medora-ai) explores explainable medical imaging in a clinician-reviewed research prototype.
-- [ClaimCheck](https://github.com/AcID3r/ClaimCheck) traces draft claims to policy excerpts and finds missing disclosures.
-- [Multi-agent pathfinding](https://github.com/AcID3r/A-Comparative-Study-of-Deep-Q-Networks-and-Traditional-Algorithms-for-Multi-Agent) compares classical planners with deep Q-networks across 15,120 evaluation episodes. Read the [Zenodo preprint](https://doi.org/10.5281/zenodo.23207956).
-
-
-
 ---
 
 # TECHNICAL STACK
@@ -95,6 +75,14 @@
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
 
 </div>
+
+<p align="center">
+  <a href="https://githubcard.com/AcID3r/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-activity">
+    <img src="https://githubcard.com/AcID3r.svg?template=profile-instrument-activity"
+         alt="GitHub profile card"
+         width="900" />
+  </a>
+</p>
 
 ---
 
