@@ -1,9 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/surveillance-header-mobile.svg" />
-  <img src="./assets/surveillance-header.svg" width="900" alt="Madhav Joshi — AI/ML engineer building deep learning systems, multimodal agents and autonomous robotics. Surveillance-style terminal with Madhav's portrait." />
-</picture>
 
 <br/>
 
